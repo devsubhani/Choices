@@ -5,8 +5,8 @@
   "main": "./public/assets/scripts/choices.min.js",
   "types": "./types/index.d.ts",
   "scripts": {
-    "start": "run-p js:watch css:watch",
-    "build": "npm run js:build && npm run css:build",
+    "start": "node init && run-p js:watch css:watch",
+    "build": "node init && npm run js:build && npm run css:build",
     "lint": "eslint assets/**/*.js",
     "coverage": "nyc npm run test:unit",
     "cypress:run": "$(npm bin)/cypress run",
@@ -90,6 +90,7 @@
     "custom-event-polyfill": "^0.3.0",
     "deepmerge": "^2.2.1",
     "fuse.js": "^3.1.0",
+    "morphdom": "^2.3.3",
     "redux": "^3.3.1"
   },
   "npmName": "choices.js",
