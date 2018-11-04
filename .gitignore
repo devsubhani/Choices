@@ -3,7 +3,6 @@ npm-debug.log
 .DS_Store
 .gitignore
 .idea
-.vscode
 package-lock.json
 
 # Test
@@ -13,3 +12,4 @@ tests/results
 coverage
 cypress/videos
 cypress/screenshots
+config.bat
