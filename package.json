@@ -5,8 +5,8 @@
   "main": "./public/assets/scripts/choices.min.js",
   "types": "./types/index.d.ts",
   "scripts": {
-    "start": "run-p js:watch css:watch",
-    "build": "npm run js:build && npm run css:build",
+    "start": "node init && run-p js:watch css:watch",
+    "build": "node init && npm run js:build && npm run css:build",
     "lint": "eslint assets/**/*.js",
     "coverage": "nyc npm run test:unit",
     "cypress:run": "$(npm bin)/cypress run",
